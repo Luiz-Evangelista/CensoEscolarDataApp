@@ -1,0 +1,15 @@
+# Microdados originais do Censo (arquivos muito grandes)
+dados/arquivos_do_censo/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/

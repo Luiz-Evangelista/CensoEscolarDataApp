@@ -1,0 +1,12 @@
+{
+  "name": "censo-escolar-data-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API (json-server) com IEs, UFs e municípios do Censo Escolar 2025",
+  "scripts": {
+    "start": "json-server --watch db.json --port 5000"
+  },
+  "devDependencies": {
+    "json-server": "0.17.4"
+  }
+}
